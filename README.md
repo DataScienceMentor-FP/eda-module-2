@@ -1,4 +1,7 @@
-# Welcome to [Slidev](https://github.com/slidevjs/slidev)!
+# Exploratory Data Analysis (EDA)
+
+### Module II: Robust Data Cleaning & Preprocessing
+
 
 To start the slide show:
 
